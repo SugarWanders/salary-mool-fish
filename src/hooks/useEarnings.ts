@@ -74,7 +74,6 @@ export const useEarnings = () => {
     }
 
     const interval = setInterval(() => {
-      const now = new Date();
       const hourlyRate = config.hourlyRate;
       const secondRate = hourlyRate / 3600;
 
